@@ -2,6 +2,7 @@ Welcome to the japlcej wiki!
 
 Reminder : 
 Stack : hapijs nodejs (server side) / React (client side)
+Git/GitHub/Heroku
 
 Server side:
 hapijs in debug mode: node --inspect src/server.js
