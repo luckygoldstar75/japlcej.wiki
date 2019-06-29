@@ -1,0 +1,11 @@
+Welcome to the japlcej wiki!
+
+Reminder : 
+Stack : hapijs nodejs (server side) / React (client side)
+
+Server side:
+hapijs in debug mode: node --inspect src/server.js
+
+
+Client side:
+React app in debug mode: npm start  App.js
