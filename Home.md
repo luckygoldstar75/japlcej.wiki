@@ -13,3 +13,5 @@ React app in debug mode: npm start  App.js
 
 Devlopment: server side : insomnia (test), geany (editor)
 client side (geany editor)
+
+Commit to git hub : git push origin master (--force)
