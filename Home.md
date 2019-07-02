@@ -10,3 +10,6 @@ hapijs in debug mode: node --inspect src/server.js
 
 Client side:
 React app in debug mode: npm start  App.js
+
+Devlopment: server side : insomnia (test), geany (editor)
+client side (geany editor)
