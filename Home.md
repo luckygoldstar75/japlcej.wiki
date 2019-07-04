@@ -19,3 +19,5 @@ Commit to git hub : git push origin master (--force)
 Deployment on heroku : change config.js to set IP server and port to 0.0.0.0 and env variable .PORT for port.
 Heroku logs : heroku logs -a japlcej --tail
 
+deploy front on amazon amplify : (from amplify console)
+https://master.d31ithzsznlzdm.amplifyapp.com/
