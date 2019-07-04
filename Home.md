@@ -5,7 +5,7 @@ Stack : hapijs nodejs (server side) / React (client side)
 Git/GitHub/Heroku
 
 Server side:
-hapijs in debug mode: node --inspect src/server.js
+hapijs in debug mode: node --inspect bootstrap.js
 
 
 Client side:
